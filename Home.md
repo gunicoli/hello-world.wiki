@@ -1,26 +1,34 @@
-# <p>Welcome to the Cripto Grupo Wiki</p>
+# Cripto Grupo
 
-<p>04/08/2018</p>
+Develop a cripto network of website with the purpose of disseminating cripto awareness in Brazil. 
+Cripto Grupo is expected to be legally bound to operate as a cripto investment fund as of September 2018. 
 
-<p>The <a href="www.criptogrupo.com.br">Cripto Grupo</a> is a Brazilian open source project dedicated to bringing awareness to the Brazilian cripto scene. 
-The company and all of its assets will gradually be made available for the community to capitalize. Being myself a self made crypto millennial I see the potential of creating a community as having a greater net effect on wealth generation than anything else. With this in mind I came to formulate the following project which will happen in 3 stages </p>
+## Getting Starterd
+These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
 
-# Getting Started 
+### Softwares / Tools / Installation 
+* Word Press
+* Docker
+* GitHub 
+* Apache
+* MySQL
+* Perl
+* Sublime Text
+* Git Markup Language
+* Cmd
+* Joomla
+* Html
+* Dropwizard - The web framework used
+* Maven - Dependency Management
+* ROME - Used to generate RSS Feeds
 
+## Contributing
+Please read CONTRIBUTING.md for details on our code of conduct, and the process for submitting pull requests to us.
 
+## Versioning
+We use SemVer for versioning. For the versions available, see the tags on this repository.
 
-
-
-
-# **APPLICATIONS **
-**Web Designers:** Adobe Photoshop (Expert)
-**Graduate and Undergraduate Students:** Finance (BSc/MSc), Econometrics (BSc/MSc) are preferred but no restriction applied
-**Social Media Manager and Analytics: **1000+ daily points of interaction (Analytics Certificate)
-**Web Development:** node.js, php, html, css, java, python, git, githubm anything else is a plus.  
-_Web developers will be responsible for designing and deploying interactive cripto websites that will cover a diverse range of industries through each master branch stage. The first 5 Pull requests are destined to the first developer to join the project. _
-
-IB Diploma Track: In honor of what used to be the CAS program I am offering a Global Project position for those student who need to collect hours directed to Community, Service and Sports (you will just have to convince them that programming is a sport 🥇 . 
-
-
-
-
+Authors
+Guilherme Nicoli - Project Leader
+Yan Huapaya - 
+Filip Tomic
