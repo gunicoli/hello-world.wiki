@@ -1,7 +1,9 @@
 # Cripto Grupo
 
-Develop a cripto network of website with the purpose of disseminating cripto awareness in Brazil. 
+Develop a cripto network of websites with the purpose of disseminating cripto awareness in Brazil. 
 Cripto Grupo is expected to be legally bound to operate as a cripto investment fund as of September 2018. 
+
+
 
 ## Getting Starterd
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
